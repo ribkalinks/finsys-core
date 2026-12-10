@@ -20,10 +20,11 @@ const (
 )
 
 type Account struct {
-	ID           string
-	Name         string
-	Type         AccountType
+	ID            string
+	Name          string
+	Type          AccountType
 	NormalBalance NormalBalance
+	Category      string
 }
 
 // NewAccount membuat akun baru dengan otomatis menentukan saldo normalnya
